@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Pitambar - Frontend Web Developer. Modern responsive website development.">
+<title>Pitambar | Frontend Web Developer</title>
+<style>
+:root{--bg:#080e1b;--panel:#101c30;--cyan:#55e7f5;--white:#f5faff;--muted:#a6b5ca;--border:#233750}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{background:var(--bg);color:var(--white);font-family:Arial,sans-serif;line-height:1.7;overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+button{font:inherit}
+.container{width:84%;max-width:1150px;margin:auto}
+header{position:sticky;top:0;z-index:100;background:rgba(8,14,27,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+nav{min-height:75px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:26px;font-weight:800;color:var(--cyan)}
+.nav-links{display:flex;align-items:center;gap:27px}
+.nav-links a{font-size:14px;color:var(--muted);transition:.3s}
+.nav-links a:hover{color:var(--cyan)}
+.menu-btn{display:none;background:none;border:1px solid var(--border);color:white;padding:7px 12px;border-radius:7px;cursor:pointer}
+section{padding:95px 0}
+.hero{min-height:660px;display:flex;align-items:center;background:radial-gradient(ellipse at 80% 40%,#12334b 0%,transparent 50%)}
+.hero-content{max-width:740px}
+.eyebrow{color:var(--cyan);letter-spacing:4px;font-size:13px;font-weight:bold}
+.hero h1{font-size:clamp(43px,7vw,76px);line-height:1.12;margin:22px 0}
+.highlight,.section-title span{color:var(--cyan)}
+.hero p,.section-desc{color:var(--muted);max-width:650px;font-size:16px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 23px;border-radius:8px;background:var(--cyan);color:#06101d;font-weight:bold;border:1px solid var(--cyan);transition:.3s}
+.btn:hover{transform:translateY(-4px);box-shadow:0 8px 25px #55e7f530}
+.btn-outline{background:transparent;color:var(--cyan)}
+.section-title{font-size:36px;margin-bottom:12px}
+.section-desc{margin-bottom:32px}
+.panel{background:var(--panel);border:1px solid var(--border);border-radius:15px;padding:28px}
+.panel p{color:var(--muted);margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px;margin-top:28px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:14px;padding:25px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:var(--cyan)}
+.card h3{color:var(--cyan);margin-bottom:10px}
+.card p{color:var(--muted);font-size:14px}
+.skill-list{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
+.skill{padding:10px 17px;border-radius:30px;color:var(--cyan);background:#142b40;border:1px solid #24445c;font-size:14px}
+.project-icon{font-size:30px;margin-bottom:15px}
+.project-link{display:inline-block;margin-top:16px;color:var(--cyan);font-size:14px}
+.contact-box{text-align:center;max-width:720px;margin:auto}
+.contact-box p{color:var(--muted);margin:12px 0}
+.contact-details{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:15px;margin-top:30px;text-align:left}
+.contact-item{background:var(--panel);border:1px solid var(--border);padding:20px;border-radius:12px;overflow-wrap:anywhere}
+.contact-item strong{display:block;color:var(--cyan);margin-bottom:8px}
+footer{padding:28px 0;text-align:center;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+.reveal{opacity:0;transform:translateY(25px);transition:.7s}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@media(max-width:700px){
+.container{width:90%}
+.menu-btn{display:block}
+.nav-links{display:none;position:absolute;top:75px;left:0;width:100%;background:#0d1829;padding:22px;flex-direction:column;gap:20px;border-bottom:1px solid var(--border)}
+.nav-links.open{display:flex}
+section{padding:70px 0}
+.hero{min-height:590px}
+.section-title{font-size:30px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header><div class="container"><nav>
+<a class="logo" href="#home">Pitambar.</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+<div class="nav-links" id="navLinks">
+<a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+</div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-content reveal">
+<div class="eyebrow">WELCOME TO MY PORTFOLIO</div>
+<h1>Hello, I'm<br><span class="highlight">Pitambar</span></h1>
+<h2>Frontend Web Developer</h2>
+<p>I create modern, responsive and user-friendly websites using HTML, CSS and JavaScript. I turn creative ideas into engaging digital experiences.</p>
+<div class="buttons"><a href="#projects" class="btn">Explore My Work</a><a href="#contact" class="btn btn-outline">Contact Me</a></div>
+</div></div></section>
+<section id="about"><div class="container reveal">
+<h2 class="section-title">About <span>Me</span></h2><p class="section-desc">Get to know me and my work.</p>
+<div class="panel"><h3>Who am I?</h3>
+<p>Hello! I'm Pitambar, a Frontend Web Developer with advanced skills in HTML, CSS and JavaScript.</p>
+<p>I enjoy designing and developing responsive websites with attractive layouts, clean code and smooth user experiences. I am interested in helping individuals and businesses build their online presence.</p>
+</div></div></section>
+<section id="skills"><div class="container reveal">
+<h2 class="section-title">My <span>Skills</span></h2><p class="section-desc">Technologies and tools I work with.</p>
+<div class="panel"><div class="skill-list">
+<span class="skill">HTML5</span><span class="skill">CSS3</span><span class="skill">JavaScript</span><span class="skill">Responsive Design</span><span class="skill">Flexbox</span><span class="skill">CSS Grid</span><span class="skill">DOM Manipulation</span><span class="skill">Git &amp; GitHub</span>
+</div></div></div></section>
+<section id="services"><div class="container reveal">
+<h2 class="section-title">My <span>Services</span></h2><p class="section-desc">How I can help your business.</p>
+<div class="grid">
+<div class="card"><div class="project-icon">🌐</div><h3>Website Development</h3><p>Modern websites for individuals and businesses.</p></div>
+<div class="card"><div class="project-icon">📱</div><h3>Responsive Design</h3><p>Websites that adapt to mobile, tablet and desktop.</p></div>
+<div class="card"><div class="project-icon">🎨</div><h3>Landing Pages</h3><p>Attractive landing pages for products and services.</p></div>
+</div></div></section>
+<section id="projects"><div class="container reveal">
+<h2 class="section-title">My <span>Projects</span></h2><p class="section-desc">A selection of website projects and demonstrations.</p>
+<div class="grid">
+<div class="card"><div class="project-icon">🏢</div><h3>Business Website</h3><p>A business website concept with service information, responsive design and contact details.</p><a class="project-link" href="mailto:pitambarswain4621@gmail.com?subject=Business%20Website">Discuss a similar project →</a></div>
+<div class="card"><div class="project-icon">👨‍💻</div><h3>Personal Portfolio</h3><p>A professional portfolio concept to showcase skills, achievements and projects.</p><a class="project-link" href="#contact">Contact Me →</a></div>
+<div class="card"><div class="project-icon">🍽️</div><h3>Restaurant Website</h3><p>A restaurant website concept featuring menu, business information and mobile-friendly layout.</p><a class="project-link" href="mailto:pitambarswain4621@gmail.com?subject=Restaurant%20Website">Discuss a similar project →</a></div>
+</div>
+<p style="font-size:13px;margin-top:20px;color:var(--muted)">Note: These are sample project descriptions. Replace them with links and screenshots of your actual completed projects.</p>
+</div></section>
+<section id="contact"><div class="container reveal"><div class="contact-box">
+<h2 class="section-title">Let's <span>Work Together</span></h2>
+<p>Have a website idea or project? Contact me. Let's create something amazing!</p>
+<div class="contact-details">
+<div class="contact-item"><strong>📧 Email</strong><a href="mailto:pitambarswain4621@gmail.com">pitambarswain4621@gmail.com</a></div>
+<div class="contact-item"><strong>📞 Phone</strong><a href="tel:+918260843397">+91 8260843397</a></div>
+</div>
+<div class="buttons" style="justify-content:center">
+<a class="btn" href="mailto:pitambarswain4621@gmail.com?subject=Website%20Project">Send Email</a>
+<a class="btn btn-outline" href="https://wa.me/918260843397" target="_blank" rel="noopener">WhatsApp Me</a>
+</div>
+</div></div></section>
+</main>
+<footer><div class="container"><p>© 2026 Pitambar. All Rights Reserved.</p><p>Designed and Developed with HTML, CSS &amp; JavaScript.</p></div></footer>
+<script>
+const menuBtn=document.getElementById("menuBtn");
+const navLinks=document.getElementById("navLinks");
+menuBtn.addEventListener("click",()=>{
+ const open=navLinks.classList.toggle("open");
+ menuBtn.setAttribute("aria-expanded",open);
+ menuBtn.textContent=open?"✕":"☰";
+});
+document.querySelectorAll(".nav-links a").forEach(link=>{
+ link.addEventListener("click",()=>{
+  navLinks.classList.remove("open");
+  menuBtn.setAttribute("aria-expanded","false");
+  menuBtn.textContent="☰";
+ });
+});
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add("visible");
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+document.querySelectorAll(".reveal").forEach(element=>observer.observe(element));
+</script>
+</body>
+</html>
